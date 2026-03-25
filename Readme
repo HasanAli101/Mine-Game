@@ -1,0 +1,72 @@
+# 🎮 Mines Game Project
+
+## 📌 Overview
+
+This is a simple **Minesweeper-style game** built using Python and Tkinter.
+The project is created to practice GUI development, game logic, and writing clean, organized code.
+
+---
+
+## 🚀 Features
+
+* Interactive graphical interface using Tkinter
+* Grid-based gameplay
+* Random mine placement system
+* Basic game mechanics implementation
+* Modular and beginner-friendly code
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```
+git clone <your-repo-link>
+cd GAME
+```
+
+### 2. Run the project
+
+```
+python src/main.py
+```
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* Tkinter
+
+---
+
+## 📈 Future Improvements
+
+* Complete win/lose detection system
+* Add timer and scoring system
+* Improve UI design and responsiveness
+* Add difficulty levels (Easy, Medium, Hard)
+* Add sound effects and animations
+
+---
+
+## 🎯 Purpose
+
+The goal of this project is to strengthen understanding of:
+
+* GUI development
+* Game logic building
+* Writing clean and maintainable code
+
+---
+
+## 🤝 Contribution
+
+This project is created for learning purposes. Anyone can modify and improve it for practice.
+
+---
+
+## 📄 License
+
+This project is for educational use only.
